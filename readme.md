@@ -81,6 +81,7 @@ Track upcoming features, planned updates, and known issues for all my Devvit app
 * v0.0.23: Updated app to latest Devvit version, updated roll modifiers.
 * v0.0.24: Updated app to latest Devvit version.
 * v0.0.25: Reupload of latest release due to app build error.
+* v0.0.26: Updated app to latest Devvit version.
 
 ---
 
